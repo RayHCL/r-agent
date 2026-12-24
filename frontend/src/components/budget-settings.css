@@ -1,0 +1,6 @@
+.run-budget { border: 0; margin: 20px 0; padding: 0; min-width: 0; }
+.run-budget legend { font-size: 14px; font-weight: 600; padding: 0; margin-bottom: 10px; }
+.budget-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(114px, 1fr)); gap: 10px; }
+.budget-fields label { display: grid; align-content: start; gap: 6px; color: var(--secondary); font-size: 12px; }
+.budget-fields input { min-width: 0; width: 100%; }
+.budget-fields input[aria-invalid=true] { border-color: #bc4e36; }

@@ -1,0 +1,18 @@
+.prompt-settings-dialog { width: min(620px, calc(100vw - 32px)); }
+.prompt-scope { display: flex; gap: 6px; margin: 16px 0; padding: 4px; background: #f4f3f6; border-radius: 9px; }
+.prompt-scope button { flex: 1; padding: 9px 14px; border: 0; border-radius: 6px; background: transparent; color: #68636f; }
+.prompt-scope button[aria-pressed="true"] { background: #fff; color: #343039; box-shadow: 0 1px 4px #2221; }
+.prompt-inherit { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; font-size: 13px; }
+.prompt-editor { box-sizing: border-box; width: 100%; min-height: 200px; resize: vertical; padding: 12px; border: 1px solid #d8d5de; border-radius: 8px; background: #fff; color: #343039; font: inherit; font-size: 13px; line-height: 1.7; }
+.prompt-editor:focus-visible { outline: 2px solid #8c74c7; outline-offset: 2px; }
+.prompt-editor:disabled { background: #f7f6f8; color: #797280; }
+.prompt-safety-note { display: flex; align-items: flex-start; gap: 8px; margin-top: 14px; color: #68636f; font-size: 12px; line-height: 1.7; }
+.prompt-safety-note svg { flex-shrink: 0; margin-top: 2px; }
+.prompt-saved { margin-top: 12px; color: #35704d; font-size: 12px; line-height: 1.7; }
+.prompt-discard { margin-top: 16px; padding: 12px; border: 1px solid #dfd7c9; border-radius: 8px; background: #faf8f3; }
+.prompt-discard p { margin: 0; color: #6c5940; font-size: 12px; line-height: 1.7; }
+.tool-approvals { max-height: 45vh; overflow: auto; border: 1px solid #d5c9ed; border-radius: 12px; background: #faf8fe; padding: 15px; margin-bottom: 12px; }
+.tool-approval h3 { display: flex; align-items: center; gap: 8px; font-size: 14px; margin: 0 0 8px; }
+.tool-approval p { color: #68636f; font-size: 12px; line-height: 1.7; margin-bottom: 12px; }
+.approval-tool-name { display: block; font-size: 12px; overflow-wrap: anywhere; }
+.tool-approval pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 180px; overflow: auto; padding: 10px; margin: 8px 0; background: #fff; border: 1px solid #e6dfef; border-radius: 6px; font-size: 12px; }

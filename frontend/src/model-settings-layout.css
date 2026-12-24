@@ -1,0 +1,92 @@
+/* The editor layout is scoped to model settings; MCP and Skill management
+   continue to use the shared form styles without these layout constraints. */
+.dialog:has(.model-settings-organized) { width: min(960px, calc(100vw - 40px)); height: min(780px, calc(100dvh - 48px)); padding: 24px; }
+.dialog:has(.model-settings-organized) > header { margin-bottom: 18px; }
+.model-settings-organized { flex: 1; min-height: 0; }
+.model-settings-tabs { display: flex; gap: 22px; border-bottom: 1px solid var(--border); margin-bottom: 22px; flex-shrink: 0; }
+.model-settings-tabs > button { display: flex; align-items: center; gap: 8px; padding: 0 1px 13px; border-bottom: 2px solid transparent; font-size: 14px; color: var(--muted); }
+.model-settings-tabs > button[aria-selected=true] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 550; }
+.model-settings-tabs > button > span { padding: 2px 6px; border-radius: 5px; background: var(--surface-soft); font-size: 12px; font-variant-numeric: tabular-nums; }
+.model-settings-organized .model-settings-layout { flex: 1; grid-template-columns: 210px minmax(0, 1fr); gap: 26px; min-height: 0; overflow: hidden; }
+.model-settings-organized .model-settings-layout[hidden], .model-settings-organized .model-title-panel[hidden] { display: none; }
+.model-settings-organized .model-settings-list { display: flex; flex-direction: column; padding-right: 20px; border-right: 1px solid var(--border); overflow: hidden; }
+.model-catalog-actions { display: grid; gap: 8px; margin-bottom: 16px; flex-shrink: 0; }
+.model-settings-organized .model-catalog-actions .model-add-button { margin: 0; min-height: 38px; background: white; color: var(--secondary); border-color: var(--border); font-size: 13px; }
+.model-settings-organized .model-catalog-actions .model-add-button:first-child { background: var(--purple-soft); border-color: #dedede; color: var(--accent); }
+.model-catalog-search { display: flex; align-items: center; gap: 7px; padding: 9px; border: 1px solid var(--border); border-radius: 8px; color: var(--muted); margin-bottom: 12px; flex-shrink: 0; }
+.model-catalog-search input { border: 0; background: transparent; min-width: 0; width: 100%; padding: 0; color: var(--ink); font-size: 13px; }
+.model-catalog-search:focus-within { border-color: #999999; }
+.model-catalog-search input:focus-visible { outline: none; }
+.model-catalog-scroll { overflow: auto; flex: 1; min-height: 0; }
+.model-settings-organized .model-list-item { gap: 8px; padding: 12px 9px; }
+.model-settings-organized .model-list-item strong { white-space: normal; overflow-wrap: anywhere; line-height: 1.6; font-size: 13px; }
+.model-settings-organized .model-list-item small { color: var(--muted); }
+.model-settings-organized .model-list-item.selected { color: var(--accent); background: var(--purple-soft); }
+.model-settings-organized .model-list-item > svg:last-child { flex-shrink: 0; }
+.model-settings-organized .model-reload-button { flex-shrink: 0; text-align: left; padding: 14px 8px 0; margin-top: 10px; border-top: 1px solid var(--border); color: var(--muted); }
+.model-catalog-mobile { display: none; }
+
+.model-settings-organized .model-editor { display: flex; flex-direction: column; overflow: hidden; min-height: 0; padding: 0; scrollbar-gutter: auto; }
+.model-editor > .model-form-heading { flex-shrink: 0; margin-bottom: 18px; color: var(--secondary); }
+.model-editor > .model-form-heading h3 { color: var(--ink); font-size: 15px; }
+.model-editor .model-form-heading > .model-draft-status { color: #91682f; background: #fbf5e9; border-radius: 5px; padding: 3px 6px; }
+.model-editor > .model-settings-error, .model-editor > .model-settings-notice, .model-editor > .model-connection-result, .model-editor > .model-delete-confirm { flex-shrink: 0; max-height: 120px; overflow: auto; margin-bottom: 12px; }
+.model-form-scroll { min-height: 0; overflow: auto; flex: 1; padding-right: 8px; scrollbar-gutter: stable; overscroll-behavior: contain; }
+.model-basic-section { padding: 0 0 8px; }
+.model-section-heading { margin-bottom: 18px; }
+.model-section-heading h4 { font-size: 14px; font-weight: 600; color: var(--ink); margin: 0 0 6px; }
+.model-section-heading p { color: var(--muted); font-size: 12px; margin: 0; }
+.model-settings-organized .model-field { font-size: 13px; margin-bottom: 18px; color: var(--secondary); }
+.model-settings-organized .model-field input, .model-settings-organized .model-field select { padding: 10px 11px; font-size: 14px; border-color: #d8d8d8; color: var(--ink); }
+.model-settings-organized .model-field small, .model-settings-organized .model-field-help { color: var(--muted); font-size: 12px; }
+.model-basic-section > .model-field-help { margin: -8px 0 18px; }
+.model-settings-organized .model-secret-section { padding: 18px; margin: 4px 0 18px; background: var(--surface-soft); border-color: var(--border); }
+.model-settings-organized .model-secret-heading { color: var(--ink); }
+.model-settings-organized .model-secret-heading strong { font-size: 14px; }
+.model-settings-organized .model-advanced, .model-test-options { border: 1px solid var(--border); border-radius: 9px; padding: 0 15px; margin-bottom: 14px; }
+.model-settings-organized .model-advanced > summary, .model-test-options > summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 0; cursor: pointer; list-style: none; font-size: 13px; color: var(--secondary); }
+.model-settings-organized .model-advanced > summary::-webkit-details-marker, .model-test-options > summary::-webkit-details-marker { display: none; }
+.model-settings-organized details[open] > summary > svg { transform: rotate(180deg); }
+.model-test-options .model-field { margin-top: 6px; }
+.model-settings-organized .model-save-note { color: var(--muted); font-size: 12px; padding-bottom: 8px; line-height: 1.8; }
+.model-editor > .model-form-actions { flex-shrink: 0; margin-top: 14px; padding-top: 16px; border-color: var(--border); gap: 10px; }
+.model-editor .model-form-actions > .primary-button, .model-editor .model-form-actions > .secondary-button { padding: 10px 14px; font-size: 13px; }
+.model-editor > .model-connection-result { margin-top: 10px; }
+.model-editor > .model-delete-confirm { margin-top: 10px; }
+.model-settings-organized .model-discovery { overflow: auto; padding-right: 8px; min-height: 0; }
+
+.model-title-panel { flex: 1; min-height: 0; overflow: auto; padding: 8px 4px 20px; }
+.model-title-panel .session-title-settings { max-width: 560px; border: 0; margin: 0 auto; padding: 8px 0 24px; }
+.model-title-panel .session-title-settings h3 { font-size: 16px; color: var(--ink); margin-bottom: 12px; }
+.model-title-panel .session-title-settings > .model-field-help { font-size: 13px; line-height: 1.9; margin: 10px 0 20px; }
+.model-title-panel .session-title-settings .model-field { margin: 24px 0 16px; }
+.model-title-panel .session-title-settings .secondary-button { width: auto; margin-top: 24px; background: var(--accent); color: white; border-color: var(--accent); font-size: 14px; padding: 10px 16px; }
+.model-title-note { max-width: 560px; margin: 0 auto; border-top: 1px solid var(--border); padding-top: 20px; font-size: 13px; line-height: 1.9; color: var(--muted); }
+
+@media (max-width: 680px) {
+  .dialog:has(.model-settings-organized) { width: calc(100vw - 24px); height: calc(100dvh - 32px); max-height: calc(100dvh - 32px); padding: 20px 18px; }
+  .dialog:has(.model-settings-organized) > header { margin-bottom: 16px; }
+  .model-settings-tabs { margin-bottom: 16px; }
+  .model-settings-organized .model-settings-layout { display: flex; flex-direction: column; gap: 16px; overflow: hidden; }
+  .model-settings-organized .model-settings-list { padding: 0 0 14px; border: 0; border-bottom: 1px solid var(--border); gap: 0; flex-shrink: 0; overflow: visible; }
+  .model-settings-organized .model-catalog-actions { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 12px; }
+  .model-settings-organized .model-catalog-actions .model-add-button { width: 100%; min-height: 36px; padding: 8px; }
+  .model-catalog-search, .model-catalog-scroll, .model-settings-organized .model-settings-list > .model-reload-button { display: none; }
+  .model-catalog-mobile { display: flex; align-items: center; gap: 12px; width: 100%; font-size: 13px; color: var(--muted); }
+  .model-catalog-mobile select { min-width: 0; flex: 1; width: 100%; border: 1px solid var(--border); border-radius: 7px; padding: 8px; background: white; color: var(--ink); text-overflow: ellipsis; }
+  .model-settings-organized .model-editor { flex: 1; min-height: 0; overflow: hidden; }
+  .model-editor > .model-form-heading { margin-bottom: 14px; }
+  .model-settings-organized .model-field input, .model-settings-organized .model-field select { font-size: 16px; }
+  .model-form-scroll { padding-right: 3px; }
+  .model-settings-organized .model-secret-section { padding: 14px; }
+  .model-editor > .model-form-actions { margin-top: 12px; padding-top: 12px; gap: 8px; }
+  .model-editor .model-form-actions > .primary-button, .model-editor .model-form-actions > .secondary-button { padding: 9px 11px; font-size: 13px; }
+  .model-editor .model-form-actions > .model-delete-button { font-size: 12px; gap: 4px; }
+  .model-editor > .model-settings-error, .model-editor > .model-settings-notice, .model-editor > .model-connection-result { max-height: 80px; }
+  .model-title-panel { padding: 8px 2px 16px; }
+}
+
+@media (max-width: 360px) {
+  .model-editor .model-form-actions > .model-delete-button { font-size: 0; padding: 9px 5px; }
+  .model-editor .model-form-actions > .model-delete-button svg { width: 16px; height: 16px; }
+}

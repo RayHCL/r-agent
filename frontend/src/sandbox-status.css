@@ -1,0 +1,11 @@
+.sandbox-status{margin:0 0 22px;padding:13px 12px;border:1px solid #e5dfee;border-radius:9px;background:#fbf9fe}
+.sandbox-status h3{display:flex;align-items:center;gap:7px;margin:0 0 11px;font-size:12px;font-weight:600;color:#755c8b}
+.sandbox-record+.sandbox-record{border-top:1px solid #e7e0ed;margin-top:12px;padding-top:12px}
+.sandbox-state-row{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.sandbox-state{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#7757a4;font-weight:550}
+.sandbox-duration{font-size:10px;color:#80718e;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sandbox-record p,.sandbox-empty{font-size:11px;line-height:1.7;color:#80718e;margin:7px 0 0}
+.sandbox-released .sandbox-state{color:#537c63}.sandbox-failed .sandbox-state,.sandbox-unknown .sandbox-state{color:#a56840}
+.sandbox-id{margin-top:9px;display:grid;gap:4px;font-size:10px;color:#8e7c9d}
+.sandbox-id code{font-size:10px;line-height:1.6;color:#796388;overflow-wrap:anywhere;user-select:text}
+.sandbox-error{display:block;margin-top:7px;font-size:10px;color:#a56840;overflow-wrap:anywhere}

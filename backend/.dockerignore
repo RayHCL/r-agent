@@ -1,0 +1,24 @@
+# Only the isolated file worker enters the Docker build context. In particular,
+# do not send .env, SQLite databases, API keys, workspaces, or the host venv.
+**
+!app/
+!app/__init__.py
+!app/contracts.py
+!app/errors.py
+!app/tools.py
+!app/tool_context.py
+!app/file_access.py
+!app/file_tools.py
+!app/docx_reader.py
+!app/document_formats.py
+!app/document_support.py
+!app/office_readers.py
+!app/pdf_reader.py
+!app/sandbox_worker.py
+!app/ocr_config.py
+!app/ocr_tools.py
+!app/schema_validator_worker.py
+!sandbox/
+!sandbox/Dockerfile
+!sandbox/ocr-requirements.txt
+!sandbox/prepare_ocr.py

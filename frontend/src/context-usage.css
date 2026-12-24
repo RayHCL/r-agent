@@ -1,0 +1,26 @@
+.context-placeholder,.context-usage{font-size:11px;color:#82788f;margin:0 3px 9px;line-height:1.6}
+.context-placeholder,.context-usage summary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-height:24px}
+.context-placeholder small{font-size:10px;color:#9890a3}
+.context-placeholder button,.context-detail button{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-size:11px}
+.context-usage summary{cursor:pointer;list-style:none;border-radius:5px}
+.context-usage summary::-webkit-details-marker{display:none}
+.context-usage summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.context-usage summary>svg{flex-shrink:0}
+.context-usage summary>svg:last-child{margin-left:auto;transition:transform .15s}
+.context-usage[open] summary>svg:last-child{transform:rotate(180deg)}
+.context-usage strong{font-weight:550;font-variant-numeric:tabular-nums}
+.context-capacity,.context-state{font-size:10px;color:#9890a3}
+.context-meter{display:inline-flex;width:54px;height:4px;background:#e9e5f0;border-radius:3px;overflow:hidden;margin:0 2px}
+.context-meter>span{background:var(--accent);border-radius:3px;height:100%}
+.context-high,.context-high .context-state{color:#997021}
+.context-high .context-meter>span{background:#c0923b}
+.context-full,.context-full .context-state{color:#b24a47}
+.context-full .context-meter>span{background:#c46660}
+.context-detail{background:#f8f7fb;border:1px solid #e9e5ef;border-radius:9px;padding:10px 13px;margin-top:6px;color:#797183;max-height:230px;overflow:auto}
+.context-detail p{margin:0 0 7px;overflow-wrap:anywhere;font-size:10px;line-height:1.7}
+.context-detail p:last-child{margin-bottom:0}
+.context-detail dl{margin:5px 0 8px;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;row-gap:3px}
+.context-detail dl>div{display:flex;justify-content:space-between;gap:8px}
+.context-detail dd{margin:0;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.context-usage,.context-placeholder{font-size:10px}.context-meter{width:36px}.context-detail dl{grid-template-columns:1fr}.context-capacity{font-size:9px}}
+.context-summary{margin:10px 0;max-width:100%}.context-summary summary{cursor:pointer;font-size:12px}.context-summary p{white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto;padding:10px;background:#f7f7f7;border-radius:8px}

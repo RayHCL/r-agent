@@ -1,0 +1,24 @@
+.session-select > svg.session-pin { display: block; flex-shrink: 0; margin-top: 4px; color: #666; }
+.session-label { display: block; min-width: 0; flex: 1; }
+.session-label > span { display: block; overflow-wrap: anywhere; }
+.session-search-snippet { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: 12px; line-height: 1.55; margin-top: 5px; font-weight: 400; overflow-wrap: anywhere; }
+.sidebar-search-error { padding: 12px; font-size: 12px; line-height: 1.6; color: #a43e35; }
+.sidebar-search-error button { margin-top: 8px; text-decoration: underline; }
+.session-export-dialog { width: min(480px, calc(100vw - 32px)); }
+.export-session-title { margin: 0 0 20px; font-weight: 500; overflow-wrap: anywhere; }
+.export-formats { border: 0; padding: 0; margin: 0 0 20px; min-width: 0; }
+.export-formats legend { font-size: 13px; color: #707070; margin-bottom: 10px; }
+.export-formats label { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid #e4e4e4; border-radius: 12px; cursor: pointer; margin-bottom: 10px; }
+.export-formats label.selected { background: #f7f7f7; border-color: #949494; }
+.export-formats input { accent-color: #262626; }
+.export-formats strong { display: block; font-size: 14px; font-weight: 600; }
+.export-formats small { display: block; margin-top: 5px; font-size: 12px; line-height: 1.5; color: #707070; }
+.export-description { color: #707070; font-size: 13px; line-height: 1.8; margin: 12px 0; }
+.export-error { color: #a43e35; font-size: 13px; }
+.export-success { display: flex; gap: 7px; align-items: center; color: #376b51; font-size: 13px; }
+.session-export-dialog .primary-button { background: #202123; color: #fff; border-color: #202123; }
+.session-export-dialog .primary-button:hover:not(:disabled) { background: #373737; }
+.session-export-dialog footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px; }
+[data-search-match] { border-radius: 8px; animation: search-match-fade 4s ease-out; }
+@keyframes search-match-fade { from { background-color: #eee9d2; } to { background-color: transparent; } }
+@media (prefers-reduced-motion: reduce) { [data-search-match] { animation: none; outline: 2px solid #b6b09a; outline-offset: 4px; } }

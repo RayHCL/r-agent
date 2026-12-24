@@ -1,0 +1,37 @@
+# OpenSandbox Server 1.1.1; server and Docker daemon run on the same development host.
+# Generate data/opensandbox.toml as described in README.md before starting the server.
+[server]
+host = "127.0.0.1"
+port = 8080
+api_key = "REPLACE_WITH_RANDOM_SERVER_KEY"
+max_sandbox_timeout_seconds = 86400
+
+[runtime]
+type = "docker"
+execd_image = "opensandbox/execd:v1.1.0"
+
+[proxy]
+# Docker Desktop bridge IPs are not directly reachable from the macOS host.
+resolve_internal = false
+
+[docker]
+network_mode = "bridge"
+publish_host = "127.0.0.1"
+host_ip = "127.0.0.1"
+no_new_privileges = true
+drop_capabilities = ["AUDIT_WRITE", "MKNOD", "NET_ADMIN", "NET_RAW", "SYS_ADMIN", "SYS_MODULE", "SYS_PTRACE", "SYS_TIME", "SYS_TTY_CONFIG"]
+pids_limit = 256
+
+[storage]
+# Explicitly allow only the workspace parent. Never put / or the project root here.
+allowed_host_paths = ["/ABSOLUTE/PATH/TO/WORKSPACE"]
+
+[ingress]
+mode = "direct"
+
+[egress]
+# The application requests deny-by-default networking for file-only workers.
+image = "opensandbox/egress:v1.1.7"
+mode = "dns+nft"
+disable_ipv6 = true
+readiness_timeout_seconds = 30.0

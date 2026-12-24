@@ -1,0 +1,18 @@
+.run-process { margin: 0 0 14px; border: 1px solid #e8e2f0; border-radius: 9px; background: #fbf9fe; overflow: hidden; }
+.run-process > summary { display: flex; align-items: center; gap: 8px; padding: 10px 12px; cursor: pointer; list-style: none; color: #88739f; font-size: 11px; }
+.run-process > summary::-webkit-details-marker { display: none; }
+.run-process > summary small { margin-left: auto; color: #a298ae; font-size: 10px; }
+.run-process > summary > svg:last-child { margin-left: auto; flex-shrink: 0; transition: transform .15s; }
+.run-process > summary small + svg { margin-left: 0; }
+.run-process[open] > summary > svg:last-child { transform: rotate(180deg); }
+.run-process > summary:focus-visible { outline: 2px solid #a78bcb; outline-offset: -3px; border-radius: 9px; }
+.run-process-content { border-top: 1px solid #eee8f5; padding: 10px 12px; }
+.run-process-step + .run-process-step { border-top: 1px solid #eee8f5; margin-top: 10px; padding-top: 10px; }
+.run-process-step .message-text { font-size: 12px; color: #83738e; }
+.run-process-tool { display: flex; width: 100%; align-items: center; gap: 7px; padding: 6px 0; text-align: left; color: #8c76a3; font-size: 11px; }
+.run-process-tool > svg { flex-shrink: 0; }
+.run-process-tool > span { min-width: 0; overflow-wrap: anywhere; }
+.run-process-tool > small { margin-left: auto; padding-left: 8px; flex-shrink: 0; color: #94889f; font-size: 10px; }
+.run-process-tool:hover { color: #735399; }
+.run-process-tool:focus-visible { outline: 2px solid #a78bcb; outline-offset: 2px; border-radius: 3px; }
+.run-empty-reply { margin: 10px 0 0; font-size: 12px; color: #9b8daa; line-height: 1.8; }

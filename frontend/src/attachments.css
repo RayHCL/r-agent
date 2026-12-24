@@ -1,0 +1,21 @@
+.attachment-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.pending-attachments { padding: 14px 16px 0; max-height: 180px; overflow-y: auto; }
+.saved-attachments { margin-top: 12px; }
+.attachment-chip { display: flex; align-items: center; gap: 9px; min-width: 0; max-width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 11px; background: #faf9fc; color: var(--muted); }
+.attachment-chip > svg { flex-shrink: 0; color: var(--accent); }
+.attachment-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.attachment-info strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 280px; color: #55505f; font-size: 12px; font-weight: 500; }
+.attachment-info small { font-size: 10px; line-height: 1.5; overflow-wrap: anywhere; }
+.attachment-info a { display: flex; align-items: center; gap: 8px; color: var(--accent); text-decoration: none; }
+.attachment-info a:hover strong { text-decoration: underline; }
+.attachment-error { border-color: #e6b5b8; }
+.attachment-error small { color: #ae3943; }
+.attachment-chip .icon-button { flex-shrink: 0; width: 24px; height: 24px; }
+.attachment-help { margin: 0; padding: 6px 16px 0; font-size: 10px; color: var(--muted); }
+@media (max-width: 600px) { .attachment-info strong { max-width: 210px; } .attachment-chip { width: 100%; } }
+@media (max-width: 480px) {
+  .composer-toolbar .composer-controls { flex: 1; gap: 4px; }
+  .composer-controls .toolbar-divider, .model-select-wrap > svg:first-child { display: none; }
+  .composer-controls .model-select-wrap { flex: 1; min-width: 0; max-width: 125px; }
+  .composer-controls .tools-button { flex-shrink: 0; }
+}
