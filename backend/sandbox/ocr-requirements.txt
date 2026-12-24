@@ -1,5 +1,5 @@
 # Inference lives only in the sandbox, never the API process.
-paddlepaddle==3.2.2
+paddlepaddle==3.3.1
 paddleocr==3.3.2
 pypdfium2==4.30.0
 Pillow==13.0.0
