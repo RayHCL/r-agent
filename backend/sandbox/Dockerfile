@@ -1,6 +1,6 @@
 # Build from backend/: docker build -f sandbox/Dockerfile -t r-agent-tools:local .
 # OpenSandbox injects and starts execd. This image only supplies the file worker.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 RUN python -m pip install --no-cache-dir 'pydantic>=2.10,<3' 'jsonschema>=4,<5' 'pypdf==7.4.2'
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 libglib2.0-0 libgl1 \
